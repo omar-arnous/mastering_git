@@ -22,3 +22,14 @@
    b. copy the commit hash/id
    c. pres q letter to quit
    d. git checkout [hash/id]
+
+7. to get back to the HEAD or where we was
+   git checkout main / git checkout -f main (if i made changes in that node and want to discard it)
+
+8. make a github repo
+
+9. change the branch name to main
+   git branch -M main
+
+10. add the remote repo to local
+    git remote add [alias (origin)] [github repo link]
