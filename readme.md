@@ -7,3 +7,6 @@
 
 2. Add a change to git local repo
    git add [file_name / .]
+
+3. Commit the changes
+   git commit -m "any commit message"
